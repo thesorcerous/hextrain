@@ -4,12 +4,18 @@ My Railway on hexagons: a train track puzzle game for children who have already 
 [My Railway](https://thesorcerous.github.io/traingame/), and for grown-ups. Draw track, turn the spinners, set the points and
 work the traffic lights to get every train to its station.
 
-- `beta/` is the test version. Every stage, level and style is open. There is no main version yet.
+- The main game: [thesorcerous.github.io/hextrain/](https://thesorcerous.github.io/hextrain/). Stages and levels open as the
+  ones before them are finished. (For grown-ups: hold "Pick a level" for three seconds to open them all.)
+- The test version: [thesorcerous.github.io/hextrain/beta/](https://thesorcerous.github.io/hextrain/beta/). Every stage, level
+  and style is open. Changes go in here first.
+- To move the test version into the main game, run `python3 tools/promote.py`, which makes `index.html` from
+  `beta/index.html`. Don't edit the main `index.html` by hand.
 - Each version is one HTML file, `index.html`, with nothing to install and nothing sent over the network. The other files in
   the folder are only for adding it to a home screen and playing offline.
 - Plain ES2015, so it runs on older iPhones and iPads.
-- Names typed in on the Names screen, and progress, stay on the device. They are kept under this game's own names
-  (`hextrain-beta-...`), apart from My Railway's, which is on the same website.
+- Names typed in on the Names screen, and progress, stay on the device. The main game keeps them as `hextrain-v1` and
+  `hextrain-names`, the test version as `hextrain-beta-v1` and `hextrain-beta-names`, so the two don't mix with each other or
+  with My Railway's, which is on the same website. Changing those names would lose everyone's progress.
 
 ## How the code is laid out (`index.html`)
 
